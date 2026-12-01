@@ -1,0 +1,28 @@
+{
+  "repo": "GMKtec-Desktop-Hackintosh-EFI",
+  "org": "ocboot",
+  "platform": "AMD",
+  "device_type": "Desktop",
+  "display_name": "GMKtec Desktop",
+  "description": "OpenCore 1.0.8 Hackintosh EFI configurations for GMKtec Desktop (1 models) — https://ocboot.com",
+  "topics": [
+    "hackintosh",
+    "opencore",
+    "opencore-efi",
+    "efi",
+    "macos",
+    "ocboot",
+    "desktop",
+    "amd",
+    "gmktec"
+  ],
+  "models": [
+    {
+      "rel": "台式机/AMD/极摩客GMKtec/M5 Pro",
+      "slug": "gmktec-m5-pro-efi",
+      "title_en": "GMKtec M5 pro",
+      "folder": "GMKtec-M5-pro",
+      "version": "1.0.8"
+    }
+  ]
+}
