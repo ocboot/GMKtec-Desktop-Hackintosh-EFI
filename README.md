@@ -17,7 +17,7 @@
 
 ## Supported Models
 
-- **GMKtec M5 pro** — [EFI Download](https://github.com/ocboot/GMKtec-Desktop-Hackintosh-EFI/releases/download/latest/GMKtec-M5-pro-EFI.7z) · [Details](https://ocboot.com/gmktec-m5-pro-efi/)
+- **GMKtec M5 pro** — [EFI Download](https://github.com/ocboot/GMKtec-Desktop-Hackintosh-EFI/releases/download/latest/GMKtec-M5-pro-EFI.7z) · [Details](https://ocboot.com/gmktec-m5-pro-hackintosh-efi/)
 
 ## Installation Guide
 
